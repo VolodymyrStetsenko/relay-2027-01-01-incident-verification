@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1140" viewBox="0 0 1500 1140" role="img"><title>One reference across two chains</title><rect width="1500" height="1140" fill="#0b1725"/><text x="64" y="66" font-family="DejaVu Sans" font-size="22" text-anchor="start" font-weight="700" fill="#51e1c3">VS SECURITY LAB     /     VOLODYMYR STETSENKO</text>
+<text x="1436" y="66" font-family="DejaVu Sans" font-size="22" text-anchor="end" font-weight="700" fill="#9cb7d2">01 JAN 2027     /     UTC</text>
+<text x="64" y="146" font-family="DejaVu Sans" font-size="54" text-anchor="start" font-weight="700" fill="white">One reference across two chains</text>
+<text x="64" y="203" font-family="DejaVu Sans" font-size="28" text-anchor="start" font-weight="400" fill="#c2d6e8">I linked a Base deposit to an Ethereum payment using an exact 32-byte match.</text>
+<rect x="64" y="251" width="1372" height="375" rx="12" fill="#13283d"/><text x="95" y="310" font-family="DejaVu Sans" font-size="25" text-anchor="start" font-weight="700" fill="#51e1c3">BASE     /     07:36:50     /     BLOCK 77,993,173</text>
+<text x="95" y="369" font-family="DejaVu Sans" font-size="42" text-anchor="start" font-weight="700" fill="white">96,396.399777 USDC</text>
+<text x="95" y="413" font-family="DejaVu Sans" font-size="25" text-anchor="start" font-weight="400" fill="#b6cede">I count the same amount once across three consecutive transfer legs.</text>
+<text x="95" y="465" font-family="DejaVu Sans" font-size="23" text-anchor="start" font-weight="400" fill="#b6cede">From</text>
+<text x="360" y="465" font-family="DejaVu Sans Mono" font-size="26" text-anchor="start" font-weight="400" fill="white">0xf12f96d0f31614b8da5853d8ab8bf80b2b8d6436</text>
+<text x="95" y="508" font-family="DejaVu Sans" font-size="23" text-anchor="start" font-weight="400" fill="#b6cede">Via</text>
+<text x="360" y="508" font-family="DejaVu Sans Mono" font-size="26" text-anchor="start" font-weight="400" fill="white">0xccc88a9d1b4ed6b0eaba998850414b24f1c315be</text>
+<text x="95" y="551" font-family="DejaVu Sans" font-size="23" text-anchor="start" font-weight="400" fill="#b6cede">Via</text>
+<text x="360" y="551" font-family="DejaVu Sans Mono" font-size="26" text-anchor="start" font-weight="400" fill="white">0xb92fe925dc43a0ecde6c8b1a2709c170ec4fff4f</text>
+<text x="95" y="594" font-family="DejaVu Sans" font-size="23" text-anchor="start" font-weight="400" fill="#b6cede">To depository</text>
+<text x="360" y="594" font-family="DejaVu Sans Mono" font-size="26" text-anchor="start" font-weight="400" fill="white">0x4cd00e387622c35bddb9b4c962c136462338bc31</text>
+<text x="70" y="690" font-family="DejaVu Sans" font-size="23" text-anchor="start" font-weight="700" fill="#51e1c3">DEPOSIT ID    =    ETHEREUM TRANSACTION REFERENCE</text>
+<text x="70" y="735" font-family="DejaVu Sans Mono" font-size="29" text-anchor="start" font-weight="400" fill="white">0x1c11b4e43c22d61961bc081d3c1713b856cecf5b393004cb15a22b36edbe2c28</text>
+<rect x="64" y="777" width="1372" height="248" rx="12" fill="#13283d"/><text x="95" y="830" font-family="DejaVu Sans" font-size="25" text-anchor="start" font-weight="700" fill="#51e1c3">ETHEREUM     /     07:36:59     /     BLOCK 26,755,963</text>
+<text x="95" y="890" font-family="DejaVu Sans" font-size="42" text-anchor="start" font-weight="700" fill="white">60.216965684734481575 ETH</text>
+<text x="95" y="946" font-family="DejaVu Sans" font-size="23" text-anchor="start" font-weight="400" fill="#b6cede">From</text>
+<text x="360" y="946" font-family="DejaVu Sans Mono" font-size="26" text-anchor="start" font-weight="400" fill="white">0xf70da97812cb96acdf810712aa562db8dfa3dbef</text>
+<text x="95" y="989" font-family="DejaVu Sans" font-size="23" text-anchor="start" font-weight="400" fill="#b6cede">To</text>
+<text x="360" y="989" font-family="DejaVu Sans Mono" font-size="26" text-anchor="start" font-weight="400" fill="white">0xf12f96d0f31614b8da5853d8ab8bf80b2b8d6436</text>
+<text x="67" y="1090" font-family="DejaVu Sans" font-size="26" text-anchor="start" font-weight="400" fill="#b6cede">The next payment at 07:37:35 carried a different reference. I excluded it.</text>
+</svg>
