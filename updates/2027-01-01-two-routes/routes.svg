@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1800" width="1440" height="1800" role="img"><title>Relay | Two USDC deposits and their Ethereum payments</title>
+<rect x="0" y="0" width="1440" height="1800" rx="0" fill="#0a1726"/>
+<rect x="72" y="68" width="12" height="36" rx="0" fill="#53e2ca"/>
+<text x="108" y="98" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#f3f8ff">VS SECURITY LAB</text>
+<text x="1365" y="98" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="400" text-anchor="end" fill="#afc5dc">01 JAN 2027   /   UTC</text>
+<rect x="72" y="145" width="1296" height="2" rx="0" fill="#29445a"/>
+<text x="72" y="238" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#53e2ca">RELAY     /     TRANSACTION ANALYSIS</text>
+<text x="66" y="363" font-family="DejaVu Sans, sans-serif" font-size="108" font-weight="700" text-anchor="start" fill="#f3f8ff">Two deposits.</text>
+<text x="66" y="482" font-family="DejaVu Sans, sans-serif" font-size="108" font-weight="700" text-anchor="start" fill="#f3f8ff">Two matching IDs.</text>
+<text x="73" y="566" font-family="DejaVu Sans, sans-serif" font-size="46" font-weight="400" text-anchor="start" fill="#f3f8ff">I matched each USDC deposit to an ETH payment</text>
+<text x="73" y="630" font-family="DejaVu Sans, sans-serif" font-size="46" font-weight="400" text-anchor="start" fill="#f3f8ff">by its full 32-byte reference.</text>
+<rect x="72" y="704" width="1296" height="286" rx="24" fill="#13283c"/>
+<rect x="72" y="736" width="8" height="222" rx="0" fill="#53e2ca"/>
+<text x="114" y="773" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#53e2ca">BASE</text>
+<text x="790" y="773" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#53e2ca">ETHEREUM</text>
+<text x="114" y="855" font-family="DejaVu Sans, sans-serif" font-size="53" font-weight="700" text-anchor="start" fill="#f3f8ff">96,396.399777</text>
+<text x="790" y="855" font-family="DejaVu Sans, sans-serif" font-size="53" font-weight="700" text-anchor="start" fill="#f3f8ff">60.216966</text>
+<text x="114" y="930" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="400" text-anchor="start" fill="#afc5dc">USDC    07:36:50</text>
+<text x="790" y="930" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="400" text-anchor="start" fill="#afc5dc">ETH    07:36:59</text>
+<rect x="604" y="831" width="93" height="5" rx="0" fill="#53e2ca"/>
+<path d="M 680 815 L 703 833 L 680 851" stroke="#53e2ca" stroke-width="6" fill="none"/>
+<text x="652" y="908" font-family="DejaVu Sans, sans-serif" font-size="31" font-weight="700" text-anchor="middle" fill="#53e2ca">+9 s</text>
+<rect x="72" y="1028" width="1296" height="286" rx="24" fill="#13283c"/>
+<rect x="72" y="1060" width="8" height="222" rx="0" fill="#91bcff"/>
+<text x="114" y="1097" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#91bcff">ARBITRUM ONE</text>
+<text x="790" y="1097" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="700" text-anchor="start" fill="#91bcff">ETHEREUM</text>
+<text x="114" y="1179" font-family="DejaVu Sans, sans-serif" font-size="53" font-weight="700" text-anchor="start" fill="#f3f8ff">61,080.076949</text>
+<text x="790" y="1179" font-family="DejaVu Sans, sans-serif" font-size="53" font-weight="700" text-anchor="start" fill="#f3f8ff">38.163506</text>
+<text x="114" y="1254" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="400" text-anchor="start" fill="#afc5dc">USDC    07:37:24</text>
+<text x="790" y="1254" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="400" text-anchor="start" fill="#afc5dc">ETH    07:37:35</text>
+<rect x="604" y="1155" width="93" height="5" rx="0" fill="#91bcff"/>
+<path d="M 680 1139 L 703 1157 L 680 1175" stroke="#91bcff" stroke-width="6" fill="none"/>
+<text x="652" y="1232" font-family="DejaVu Sans, sans-serif" font-size="31" font-weight="700" text-anchor="middle" fill="#91bcff">+11 s</text>
+<text x="72" y="1423" font-family="DejaVu Sans, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#afc5dc">USDC SOURCE   /   ETH RECIPIENT</text>
+<text x="72" y="1490" font-family="DejaVu Sans Mono, monospace" font-size="48" font-weight="400" text-anchor="start" fill="#f3f8ff">0xf12f96d0f31614b8da5853d8ab8bf80b2b8d6436</text>
+<rect x="72" y="1543" width="1296" height="2" rx="0" fill="#29445a"/>
+<text x="72" y="1610" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="400" text-anchor="start" fill="#afc5dc">ETH rounded to six decimals. Time gaps use block timestamps.</text>
+<text x="72" y="1665" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="400" text-anchor="start" fill="#f3f8ff">I found no basis to count either deposit as a recovery.</text>
+<text x="72" y="1753" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#53e2ca">Volodymyr Stetsenko</text>
+<text x="1368" y="1753" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="400" text-anchor="end" fill="#afc5dc">Relay deposit events  /  Ethereum records</text></svg>
