@@ -1,0 +1,1627 @@
+{
+  "chain": 1,
+  "utc": "2027-01-01T07:25:23Z",
+  "block": 26755905,
+  "block_hash": "0x56036a3dd0246076b599301054febd319c1c488d783deb8cac55c0e789d37ac2",
+  "tx": "0x7066df81f0ff1a3bb0d6b12f75e92669418406dccd6e56a80709eb1c8718f0fe",
+  "position": 77,
+  "sender": "0x64caecc12e10d5bbd53a4b08f3da7da3dc3030ff",
+  "recipient": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+  "success": 1,
+  "balances": [
+    {
+      "utc": "2027-01-01T07:25:11Z",
+      "block": 26755904,
+      "hash": "0x58721997104e5c7cfb736ca4abdb17b2323345d38dc4383940fd561de7788b32",
+      "account": "0xf12f96d0f31614b8da5853d8ab8bf80b2b8d6436",
+      "wei": 111597295049257781190
+    },
+    {
+      "utc": "2027-01-01T07:25:23Z",
+      "block": 26755905,
+      "hash": "0x56036a3dd0246076b599301054febd319c1c488d783deb8cac55c0e789d37ac2",
+      "account": "0xf12f96d0f31614b8da5853d8ab8bf80b2b8d6436",
+      "wei": 111597295049257781190
+    }
+  ],
+  "trace": [
+    {
+      "path": [],
+      "kind": "call",
+      "sender": "0x64caecc12e10d5bbd53a4b08f3da7da3dc3030ff",
+      "recipient": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "wei": 2,
+      "error": null
+    },
+    {
+      "path": [
+        0
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "wei": 0,
+      "error": "Reverted"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "wei": 0,
+      "error": "Reverted"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1
+      ],
+      "kind": "call",
+      "sender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "recipient": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "wei": 0,
+      "error": "Reverted"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa8443fcb729829c39e3dc0de0a4b0ec9be455dc5",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "kind": "call",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x800c32eaa2a6c93cf4cb51794450ed77fbfbb172",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "kind": "staticcall",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0x399740157391a9f1bf4e9921a8834f9bc8f2678e",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "kind": "call",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "kind": "call",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        4
+      ],
+      "kind": "call",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        4,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "recipient": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "wei": 62617711118355791872,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        5
+      ],
+      "kind": "call",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0x399740157391a9f1bf4e9921a8834f9bc8f2678e",
+      "wei": 62617711118355791872,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        6
+      ],
+      "kind": "call",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0x399740157391a9f1bf4e9921a8834f9bc8f2678e",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        6,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x399740157391a9f1bf4e9921a8834f9bc8f2678e",
+      "recipient": "0xacce550000863572b867e661647cd7d97b72c507",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        6,
+        1
+      ],
+      "kind": "call",
+      "sender": "0x399740157391a9f1bf4e9921a8834f9bc8f2678e",
+      "recipient": "0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5",
+      "wei": 62555155962393398,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        6,
+        1,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5",
+      "recipient": "0xd25c6f0293d41758552b0b27d6f69353a1134d51",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        6,
+        1,
+        1
+      ],
+      "kind": "delegatecall",
+      "sender": "0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5",
+      "recipient": "0x544e62df13d6273e64b06ac1afd925c8dcbc6569",
+      "wei": 62555155962393398,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        6,
+        2
+      ],
+      "kind": "call",
+      "sender": "0x399740157391a9f1bf4e9921a8834f9bc8f2678e",
+      "recipient": "0xf12f96d0f31614b8da5853d8ab8bf80b2b8d6436",
+      "wei": 62555155962393398474,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "kind": "delegatecall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa8443fcb729829c39e3dc0de0a4b0ec9be455dc5",
+      "wei": 0,
+      "error": "Reverted"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x3c6c4fc94f1493b9d76c5e4c4cdedb444d3cc0a2",
+      "wei": 0,
+      "error": "Reverted"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x3c6c4fc94f1493b9d76c5e4c4cdedb444d3cc0a2",
+      "recipient": "0x2a53833cc95548cf52c7b159110e22d3a9018f32",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1
+      ],
+      "kind": "call",
+      "sender": "0x3c6c4fc94f1493b9d76c5e4c4cdedb444d3cc0a2",
+      "recipient": "0x2639728c2d03f382ef864ce8af77a70a41956c6c",
+      "wei": 0,
+      "error": "Reverted"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0
+      ],
+      "kind": "call",
+      "sender": "0x2639728c2d03f382ef864ce8af77a70a41956c6c",
+      "recipient": "0xc21055d01950c0e9d716d445538a43ba18e65204",
+      "wei": 0,
+      "error": "Reverted"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xc21055d01950c0e9d716d445538a43ba18e65204",
+      "recipient": "0x30a88bf894d1b806125a23ebf23d715496fd7102",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0,
+        0,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x30a88bf894d1b806125a23ebf23d715496fd7102",
+      "recipient": "0x2639728c2d03f382ef864ce8af77a70a41956c6c",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0,
+        1
+      ],
+      "kind": "staticcall",
+      "sender": "0xc21055d01950c0e9d716d445538a43ba18e65204",
+      "recipient": "0x30a88bf894d1b806125a23ebf23d715496fd7102",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0,
+        2
+      ],
+      "kind": "call",
+      "sender": "0xc21055d01950c0e9d716d445538a43ba18e65204",
+      "recipient": "0x30a88bf894d1b806125a23ebf23d715496fd7102",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0,
+        2,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x30a88bf894d1b806125a23ebf23d715496fd7102",
+      "recipient": "0x2639728c2d03f382ef864ce8af77a70a41956c6c",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0,
+        3
+      ],
+      "kind": "staticcall",
+      "sender": "0xc21055d01950c0e9d716d445538a43ba18e65204",
+      "recipient": "0x30a88bf894d1b806125a23ebf23d715496fd7102",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0,
+        4
+      ],
+      "kind": "staticcall",
+      "sender": "0xc21055d01950c0e9d716d445538a43ba18e65204",
+      "recipient": "0xf41a6b8616e6e5b6cd5c680547fc3a3e5a4fbb83",
+      "wei": 0,
+      "error": "Reverted"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        1,
+        0,
+        4,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0xf41a6b8616e6e5b6cd5c680547fc3a3e5a4fbb83",
+      "recipient": "0xe844701934d9c6085b292e428f41b911cc0b3872",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1
+      ],
+      "kind": "call",
+      "sender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "recipient": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa8443fcb729829c39e3dc0de0a4b0ec9be455dc5",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "kind": "call",
+      "sender": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "recipient": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "kind": "call",
+      "sender": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "recipient": "0xde92c4060e8312293d718d55037ec247b05b6880",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0xde92c4060e8312293d718d55037ec247b05b6880",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "kind": "call",
+      "sender": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "recipient": "0xca14007eff0db1f8135f4c25b34de49ab0d42766",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        3
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        3,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        4
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        4,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "kind": "delegatecall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa8443fcb729829c39e3dc0de0a4b0ec9be455dc5",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xca14007eff0db1f8135f4c25b34de49ab0d42766",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "kind": "call",
+      "sender": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "recipient": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "kind": "call",
+      "sender": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "recipient": "0xca14007eff0db1f8135f4c25b34de49ab0d42766",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        3
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xca14007eff0db1f8135f4c25b34de49ab0d42766",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        4
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        4,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "recipient": "0xca14007eff0db1f8135f4c25b34de49ab0d42766",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        2
+      ],
+      "kind": "call",
+      "sender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1
+      ],
+      "kind": "delegatecall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa8443fcb729829c39e3dc0de0a4b0ec9be455dc5",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        1
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "kind": "call",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "kind": "staticcall",
+      "sender": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "kind": "call",
+      "sender": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "recipient": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "kind": "staticcall",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "kind": "staticcall",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "kind": "staticcall",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "kind": "call",
+      "sender": "0x111111125421ca6dc452d289314280a0f8842a65",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        3,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        3
+      ],
+      "kind": "staticcall",
+      "sender": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "recipient": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        1,
+        2,
+        0,
+        3,
+        0
+      ],
+      "kind": "delegatecall",
+      "sender": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "recipient": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        2
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        3
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        1,
+        3,
+        0
+      ],
+      "kind": "call",
+      "sender": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "recipient": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "wei": 141490762810998,
+      "error": null
+    },
+    {
+      "path": [
+        2
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x3e2e3712614206b1927d8a5eb13fb628b38ead46",
+      "wei": 141490762811000,
+      "error": null
+    },
+    {
+      "path": [
+        3
+      ],
+      "kind": "staticcall",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        4
+      ],
+      "kind": "call",
+      "sender": "0xaa700e1ea7dadb5d426fab0b70f88013c2cd13bc",
+      "recipient": "0x3e2e3712614206b1927d8a5eb13fb628b38ead46",
+      "wei": 0,
+      "error": null
+    },
+    {
+      "path": [
+        4,
+        0
+      ],
+      "kind": "call",
+      "sender": "0x3e2e3712614206b1927d8a5eb13fb628b38ead46",
+      "recipient": "0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97",
+      "wei": 78814591978092,
+      "error": null
+    },
+    {
+      "path": [
+        4,
+        1
+      ],
+      "kind": "call",
+      "sender": "0x3e2e3712614206b1927d8a5eb13fb628b38ead46",
+      "recipient": "0x64caecc12e10d5bbd53a4b08f3da7da3dc3030ff",
+      "wei": 62676170832908,
+      "error": null
+    }
+  ]
+}
