@@ -20,3 +20,24 @@ I compared [Ethereum and Base snapshots](checkpoints.json) on two RPC endpoints 
 The [Relay status page](https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6) reports a pause across supported chains and says user funds are safe. The [incident metadata](status.json) distinguishes record creation at 07:57:10 from first display at 08:02:59. Neither establishes the exact second that every service stopped. I have no independent reconciliation of user liabilities, confirmed root cause or verified human identity.
 
 I used AI assistance for data retrieval, code, calculations and writing. I take responsibility for separating measurements from third-party claims. The evidence covers public records only.
+
+## Three waves across six networks
+
+I matched **18 successful transactions** from `0x2bb4ec3f433f72ce984eba2b4832209bae151363` to the [Relay V2 depository](registry.json) at `0x4cd00e387622c35bddb9b4c962c136462338bc31`. I counted **160 token Transfer events** from the depository to `0xf12f96d0f31614b8da5853d8ab8bf80b2b8d6436`. Block timestamps across different chains give approximate ordering.
+
+| Network | Chain ID | First UTC | Second UTC | Third UTC | Matching events by wave |
+|---|---:|---|---|---|---|
+| Unichain | 130 | 06:42:17 | 07:20:38 | 07:58:08 | 1 / 1 / 1 |
+| ZKsync Era | 324 | 06:42:22 | 07:20:42 | 07:58:12 | 1 / 1 / 1 |
+| Ethereum | 1 | 06:42:23 | 07:20:47 | 07:58:11 | 23 / 23 / 23 |
+| Robinhood Chain | 4663 | 06:42:25 | 07:20:45 | 07:58:15 | 8 / 8 / 8 |
+| Base | 8453 | 06:42:27 | 07:20:48 | 07:58:18 | 18 / 18 / 18 |
+| Ink | 57073 | 06:42:33 | 07:20:53 | 07:58:23 | 3 / 3 / 1 |
+
+I found 54 matching events in the first wave alone. The Ethereum and Base transactions each included **1.000196 USDC** and **0.000624570631346562 ETH**, alongside other assets. I cannot infer a test purpose. I count 728,580.900388 USDC across all six Ethereum and Base transactions. I keep those amounts separate from downstream ETH to avoid double counting.
+
+I checked [six receipts](batches.csv), [123 token events](token-events.csv) and [every call frame](call-tree.csv) in those transactions on Ethereum and Base. I checked [12 more receipts](additional.csv) and [37 matching events](additional-events.csv) on the four other chains using narrower windows and a single endpoint per chain. I have no complete chain-wide census. I also recorded [66 outbound transactions](activity.csv) from the initial pair on Ethereum and Base, including six failures. I reconcile sender nonces against the first snapshots. I use attempted values only as transaction fields.
+
+My [historical samples](history.csv) put the initial pair at 5,701.118379604444272661 ETH across Ethereum and Base around 08:54, then 6,053.575258780663846428 ETH around 09:05. These are time-specific balances. I cannot assign every unit to the depository or determine which liabilities remained unsettled from those balances.
+
+I used [Relay's chain registry](https://api.relay.link/chains) and [description of depository settlement](https://docs.relay.link/references/protocol/components/depository). Run `python3 -B audit.py` to replay both sections with Python 3.10 or newer.

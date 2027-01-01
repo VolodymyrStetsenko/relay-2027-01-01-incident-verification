@@ -1,0 +1,26 @@
+{
+  "1": {
+    "chainId": "ethereum",
+    "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+  },
+  "130": {
+    "chainId": "unichain",
+    "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+  },
+  "324": {
+    "chainId": "zksync",
+    "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+  },
+  "4663": {
+    "chainId": "robinhood",
+    "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+  },
+  "8453": {
+    "chainId": "base",
+    "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+  },
+  "57073": {
+    "chainId": "ink",
+    "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+  }
+}
