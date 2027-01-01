@@ -1,0 +1,85 @@
+{
+  "source": "https://api.relay.link/chains",
+  "samples": [
+    {
+      "capture": "2027-01-01T14:26:04+00:00",
+      "sha256": "19044bcf123fe0fbeffdacb23c5c815738871ba4e1c94d1038be105694679d64",
+      "chains": {
+        "1": {
+          "solver": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+          "unique_solver_addresses": 10,
+          "v3": {
+            "erc20Router": "0xb92fe925dc43a0ecde6c8b1a2709c170ec4fff4f",
+            "approvalProxy": "0xccc88a9d1b4ed6b0eaba998850414b24f1c315be"
+          },
+          "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+        },
+        "8453": {
+          "solver": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+          "unique_solver_addresses": 41,
+          "v3": {
+            "erc20Router": "0xb92fe925dc43a0ecde6c8b1a2709c170ec4fff4f",
+            "approvalProxy": "0xccc88a9d1b4ed6b0eaba998850414b24f1c315be"
+          },
+          "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+        },
+        "42161": {
+          "solver": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+          "unique_solver_addresses": 1,
+          "v3": {
+            "erc20Router": "0xb92fe925dc43a0ecde6c8b1a2709c170ec4fff4f",
+            "approvalProxy": "0xccc88a9d1b4ed6b0eaba998850414b24f1c315be"
+          },
+          "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+        }
+      }
+    },
+    {
+      "capture": "2027-01-01T19:47:08+00:00",
+      "sha256": "fa85b28472672cc2a72234c63394f14c605ed79df8cebba42376e1fa08449c7c",
+      "chains": {
+        "1": {
+          "solver": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+          "unique_solver_addresses": 10,
+          "v3": {
+            "erc20Router": "0xb92fe925dc43a0ecde6c8b1a2709c170ec4fff4f",
+            "approvalProxy": "0xccc88a9d1b4ed6b0eaba998850414b24f1c315be"
+          },
+          "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+        },
+        "8453": {
+          "solver": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+          "unique_solver_addresses": 41,
+          "v3": {
+            "erc20Router": "0xb92fe925dc43a0ecde6c8b1a2709c170ec4fff4f",
+            "approvalProxy": "0xccc88a9d1b4ed6b0eaba998850414b24f1c315be"
+          },
+          "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+        },
+        "42161": {
+          "solver": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+          "unique_solver_addresses": 1,
+          "v3": {
+            "erc20Router": "0xb92fe925dc43a0ecde6c8b1a2709c170ec4fff4f",
+            "approvalProxy": "0xccc88a9d1b4ed6b0eaba998850414b24f1c315be"
+          },
+          "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31"
+        }
+      }
+    }
+  ],
+  "docs": {
+    "url": "https://docs.relay.link/references/api/api_resources/contract-addresses.md",
+    "evm_solver": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+    "capture": "2027-01-01T19:47:57+00:00",
+    "sha256": "b075b7e676e6488ade81adcbf1618469c5a251089dca28170647b52aef77f758"
+  },
+  "status": {
+    "source": "https://status.relay.link/api/v2/incidents.json",
+    "incident_id": "01MB841C0G61KF82DE936YAMB6",
+    "created_at": "2027-01-01T07:57:10Z",
+    "display_at": "2027-01-01T08:02:59Z",
+    "capture": "2027-01-01T19:47:57+00:00",
+    "sha256": "765e7f4682afed0c6ce987d3c59c6adf4371ae1fa11b4886a970765301eeec3e"
+  }
+}
