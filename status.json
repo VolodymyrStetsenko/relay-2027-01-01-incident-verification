@@ -1,0 +1,37 @@
+{
+  "source": "https://status.relay.link/api/v2/incidents.json",
+  "id": "01MB841C0G61KF82DE936YAMB6",
+  "created_at": "2027-01-01T07:57:10Z",
+  "updates": [
+    {
+      "id": "01MB8NZ8QCFJM17W4VWSM4SET3",
+      "created_at": "2027-01-01T13:10:35Z",
+      "display_at": "2027-01-01T13:11:46Z",
+      "status": "identified"
+    },
+    {
+      "id": "01MB8DHG8CZEBK96GDNPV5EPZX",
+      "created_at": "2027-01-01T10:43:15Z",
+      "display_at": "2027-01-01T10:44:33Z",
+      "status": "identified"
+    },
+    {
+      "id": "01MB87R954GT2EJ3QWPG1SFERW",
+      "created_at": "2027-01-01T09:02:06Z",
+      "display_at": "2027-01-01T09:04:47Z",
+      "status": "investigating"
+    },
+    {
+      "id": "01MB86W8KMB7FV7PHQ487PVMYF",
+      "created_at": "2027-01-01T08:46:48Z",
+      "display_at": "2027-01-01T08:50:29Z",
+      "status": "investigating"
+    },
+    {
+      "id": "01MB841DJERJ84E95QENKWGNZ0",
+      "created_at": "2027-01-01T07:57:11Z",
+      "display_at": "2027-01-01T08:02:59Z",
+      "status": "investigating"
+    }
+  ]
+}
