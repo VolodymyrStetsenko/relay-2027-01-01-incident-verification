@@ -1,6 +1,29 @@
-# Relay | Tracing the funds on 1 January 2027
+# Relay incident · 1 January 2027
 
-**Volodymyr Stetsenko · VS Security Lab · Public evidence record · UTC**
+**[Volodymyr Stetsenko](https://github.com/VolodymyrStetsenko) · [VS Security Lab](https://github.com/VolodymyrStetsenko/VS-Security-Lab)** · On-chain investigation · All times UTC
+
+I traced the USDC behind two Ethereum payments at 07:36:59 and 07:37:35. I also tracked six later ETH transfers from two reported addresses.
+
+[Ethereum transfers](#ethereum-transfers) · [Six-network timeline](#three-waves-across-six-networks) · [Methods and checks](METHODS.md#reproduction) · [Sources and open questions](#public-claims-and-remaining-questions)
+
+## Four transfers out, two deposits back
+
+I traced **157,476.476726 USDC** from Relay’s depository to one address on Base and Arbitrum One. On each chain, two transfers accounted for the entire native USDC balance that went back into the depository. I matched each deposit ID to the full input of an Ethereum payment to the same address. The two payments totalled **98.380471551965046425 ETH**.
+
+Both payments already appear in my [Ethereum ledger](ethereum-in.csv). Adding the deposits to the payments would count each route twice. The public records leave open what authorised the four initial transfers.
+
+**[Read the full analysis](updates/2027-01-01-solver/README.md)** · [Transaction ledger](updates/2027-01-01-solver/README.md#ledger) · [Reproduce the checks](updates/2027-01-01-solver/README.md#how-to-reproduce)
+
+### Supporting records
+
+| Question | Evidence |
+| --- | --- |
+| How did I match the first payment? | [Base deposit and Ethereum transaction](updates/2027-01-01-usdc/README.md) |
+| Why did the second payment have a different ID? | [Base and Arbitrum One routes compared](updates/2027-01-01-two-routes/README.md) |
+| What changed between monitoring checkpoints? | [Balances, nonces and gaps in trace coverage](updates/2027-01-01T18-20-51Z-monitoring-gap-check.md) |
+| How did Relay revise its restoration notice? | [Two captures of the same status update](updates/2027-01-01T18-49-01Z-status.md) |
+
+## Ethereum transfers
 
 I followed the two addresses reported in connection with the Relay service interruption. On Ethereum I found six successful transfers to two further addresses between 11:21:11 and 11:26:23. Both routes began with exactly 1 ETH. I measure **6,662.389128690309825315 ETH** in those six transfers. A transfer sum alone cannot establish Relay's net loss.
 
